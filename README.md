@@ -1,4 +1,4 @@
-# Hi there! 👋 I'm Muhammad Ali
+# Hi there! 👋 I'm MohammadAli
 
 ### AI & Full-Stack Developer | Computer Engineering Student | Tech Enthusiast
 
